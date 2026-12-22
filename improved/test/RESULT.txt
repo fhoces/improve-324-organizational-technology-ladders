@@ -1,0 +1,22 @@
+Tests on made-up files (MADE UP, FOR EXECUTION ONLY). Results as passed or failed only.
+passed	filters drop staffing, internship, part-time and Q4 2022 rows
+passed	instrument equals the hand computation (firm 1)
+passed	instrument equals the hand computation (firm 2)
+passed	uninteracted terms kept as controls
+passed	at-least-N postings rule
+passed	OLS slope equals statsmodels with dummies
+passed	OLS clustered error equals statsmodels (CR1)
+passed	IV slope equals explicit 2SLS with dummies
+passed	two-way clustered error equals statsmodels
+passed	cell education shares equal a direct count
+passed	cell IV with the education control (advdeg) equals explicit 2SLS with dummies
+passed	cell IV with the education control (both) equals explicit 2SLS with dummies
+passed	whole chain runs end to end on made-up postings (columns 1 to 4)
+passed	firm IV: planted effect inside the 95 percent interval
+passed	firm OLS: planted effect outside the 95 percent interval (confounder planted)
+passed	firm IV: first-stage F above 23.1
+passed	cell IV: planted effect inside the 95 percent interval
+passed	cell IV: first-stage F above 10
+passed	cell IV sample not larger than cell OLS sample
+passed	units switch divides the coefficient by 100
+passed	weights switch runs

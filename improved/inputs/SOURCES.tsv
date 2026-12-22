@@ -1,0 +1,6 @@
+file	address	fetched	sha256
+arxiv-src/2608.11626.src	https://arxiv.org/src/2608.11626	2026-12-18	83f8185162ac301a55c0807d33cea79a01b0307060ecaa516c08f17145815399
+onet_teleworkable_blscodes.csv	https://raw.githubusercontent.com/jdingel/DingelNeiman-workathome/master/onet_to_BLS_crosswalk/output/onet_teleworkable_blscodes.csv (commit 38823570)	2026-12-18	bcfacfdcbb45ebe8261a98e0e87426c05f50aa5c0298a80cf18bc1acd03e67d4
+genaiexp_estz_occscores.csv	https://raw.githubusercontent.com/gschubert/website/gh-pages/genaiexp_estz_occscores.csv (commit 1fcbbd93)	2026-12-18	46840e32def3b7f8a1a1d6a55dd793b51624ccb85b20466e187c205571711a1d
+author-site/remoteai_ladder_v2.pdf	https://raw.githubusercontent.com/gschubert/website/gh-pages/remoteai_ladder_v2.pdf (listed on https://sites.google.com/view/gregorschubert; not an input of the code)	2026-12-18	0231f9c3756d20668cae182b041ff608c09df8089e9f2f999be2a23717aecf18
+author-site/remoteai_latest.pdf	https://raw.githubusercontent.com/gschubert/website/gh-pages/remoteai_latest.pdf (listed on https://sites.google.com/view/gregorschubert; not an input of the code)	2026-12-18	33ba11d1502b1eb818f4756c534ad2de4099c89e3f8440d0029cacc9926b31c0
