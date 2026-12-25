@@ -5,8 +5,8 @@
 | Study | Organizational Technology Ladders: Remote Work and Generative AI Adoption |
 | Authors | Gregor Schubert, 2026 |
 | Version used | arXiv 2608.11626, version 1, dated 13 August 2026, https://arxiv.org/abs/2608.11626 |
-| Census score before | 3 of 7: method described in detail; no code or data published |
-| Census score after | 4 of 7: code written by the census project, not run on the author's data; mark "our code" |
+| Census score before | 4 of 7 since 25 December 2026: the author's public scores of exposure to generative AI by occupation are the data behind Figure 6; no code published. It was 3 of 7 when this work was done |
+| Census score after | 4 of 7, the same as before: code written by the census project, not run on the author's data; mark "our code" |
 | Date | 18 December 2026 (searches, code, checks); 21 December 2026 (second check, two corrections, this report) |
 | Done by | Claude Opus 5.5 (searches, plan, code and checks) and Claude Opus 5.6 (second check, corrections, report), under the census project's improvement protocol |
 | Cost | 7.79 dollars at API list prices: 6.47 for the plan, code and checks of 18 December and 1.32 for the second check. The estimate before the work was 3 to 8 dollars |
@@ -14,8 +14,13 @@
 ## 1. Summary
 The paper estimates that firms with 10 percentage points more remote job postings in 2021-2022 later had about 0.4
 points more postings asking for generative AI skills (Table II, column 2: 4.06, t statistic 7.35). The author published
-no code and no data for it. This work adds Python code from job postings to Table II, which moves the study from 3
-to 4 of 7: code now exists, though it cannot be run without a commercial data set.
+no code for it. This work adds Python code from job postings to Table II. The code exists now, though it cannot be run
+without a commercial data set.
+
+**The score does not move.** When this work was done, the study stood at 3 of 7, and the code raised it to 4. On 25 December
+2026 the census project raised the published score to 4, because the author's public scores of exposure by occupation, written
+with others for a companion paper, are the data behind Figure 6 of this paper. Code that cannot run on the author's data
+gives no more than 4, so the improvement no longer raises the score. The code did not change.
 
 ## 2. What the author published
 The paper and its LaTeX source, with no code, no data and no availability statement. Places searched on 18 December 2026:
